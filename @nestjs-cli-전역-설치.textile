@@ -16,20 +16,19 @@ export NVM_DIR="$HOME/.nvm"
 
 ✅ 4️⃣ 설정 다시 로드
 source ~/.zshrc
-
 또는 터미널 완전히 껐다 켜도 됨
 
 nvm --version
-# 0.40.3
+// 0.40.3
 
 nvm install 20
 nvm use 20
 
 node -v
-# v20.x.x
+// v20.x.x
 
 ✅ 5️⃣ 마지막으로 Nest CLI 전역 설치
 npm install -g @nestjs/cli
 
 nest --version
-#11.0.14
+// 11.0.14
