@@ -32,5 +32,6 @@
 `nest g service 모듈명 --no-spec`
 > cli 는 '모듈명' 폴더를 찾아 그 안에 서비스 파일 생성 및 모듈 파일 내에 프로바이더를 자동으로 넣어줌
 <img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/11addeaf-2566-47f1-b9c3-993e601cc3da" />
+
 #### 컨트롤러에서 서비스 생성
 
