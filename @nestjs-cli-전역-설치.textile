@@ -1,10 +1,10 @@
-✅ 1️⃣ brew install nvm
+<h3>✅ 1️⃣ brew install nvm</h3>
 이미 설치돼 있으면 “already installed” 뜸 → 무시
 
-✅ 2️⃣ nvm 디렉토리 생성
+<h3>✅ 2️⃣ nvm 디렉토리 생성</h3>
 mkdir -p ~/.nvm
 
-✅ 3️⃣ ~/.zshrc 에 nvm 로드 설정 추가
+<h3>✅ 3️⃣ ~/.zshrc 에 nvm 로드 설정 추가</h3>
 nano ~/.zshrc
 
 맨 아래에 그대로 복붙 👇
@@ -14,12 +14,12 @@ export NVM_DIR="$HOME/.nvm"
 
 저장: Ctrl + O Enter Ctrl + X
 
-✅ 4️⃣ 설정 다시 로드
+<h3>✅ 4️⃣ 설정 다시 로드</h3>
 source ~/.zshrc
 또는 터미널 완전히 껐다 켜도 됨
 
 nvm --version
-// 0.40.3
+// 0.40.3# * 
 
 nvm install 20
 nvm use 20
@@ -27,7 +27,7 @@ nvm use 20
 node -v
 // v20.x.x
 
-✅ 5️⃣ 마지막으로 Nest CLI 전역 설치
+<h3>✅ 5️⃣ 마지막으로 Nest CLI 전역 설치</h3>
 npm install -g @nestjs/cli
 
 nest --version
