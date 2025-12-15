@@ -11,13 +11,14 @@
 ## Controller
 * 들어오는 요청을 처리하고 클라이언트에 응답을 반환
 * 컨트롤러는 @ Controller 데코레이터로 클래스를 데코레이션하여 정의함
-<img width="285" height="77" alt="image" src="https://github.com/user-attachments/assets/c9483933-9d6b-41c1-ab31-d1c4f75c633c" />
+<img width="779" height="334" alt="image" src="https://github.com/user-attachments/assets/5e0e2e4b-f5b2-4241-a65b-da6257ca39dc" />
+
 
 * 데코레이터를 인자를 Controller 에 의해서 처리되는 '경로'로 받음
 #### 컨트롤러 생성
 `nest g controller 모듈명 --no-spec`
-> cli 는 '모듈명' 폴더를 찾아 그 안에 컨트롤러 파일 생성 및 모듀 파일 내에 컨트롤러를 자동으로 넣어줌
-<img width="779" height="334" alt="image" src="https://github.com/user-attachments/assets/82809feb-b99a-4c0a-aeb9-87101b345e16" />
+> cli 는 '모듈명' 폴더를 찾아 그 안에 컨트롤러 파일 생성 및 모듈 파일 내에 컨트롤러를 자동으로 넣어줌
+<img width="779" height="334" alt="image" src="https://github.com/user-attachments/assets/2cadbacf-025b-46dc-ac05-b34000f67ef6" />
 
 
 ## Providers
@@ -30,4 +31,6 @@
 * 서비스는 컨트롤러에서 데이터의 유효성 체크를 하거나 DB에 아이템을 생성하는 등의 작업을 하는 부분을 처리함
 #### 서비스 생성
 `nest g service 모듈명 --no-spec`
-<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/c18cb265-2d3f-452f-b247-08e3ecafd9a9" />
+> cli 는 '모듈명' 폴더를 찾아 그 안에 서비스 파일 생성 및 모듈 파일 내에 프로바이더를 자동으로 넣어줌
+<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/11addeaf-2566-47f1-b9c3-993e601cc3da" />
+
