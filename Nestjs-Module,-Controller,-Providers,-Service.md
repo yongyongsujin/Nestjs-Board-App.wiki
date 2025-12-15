@@ -12,6 +12,7 @@
 * 들어오는 요청을 처리하고 클라이언트에 응답을 반환
 * 컨트롤러는 @ Controller 데코레이터로 클래스를 데코레이션하여 정의함
 <img width="285" height="77" alt="image" src="https://github.com/user-attachments/assets/c9483933-9d6b-41c1-ab31-d1c4f75c633c" />
+
 * 데코레이터를 인자를 Controller 에 의해서 처리되는 '경로'로 받음
 #### 컨트롤러 생성
 `nest g controller 모듈명 --no-spec`
