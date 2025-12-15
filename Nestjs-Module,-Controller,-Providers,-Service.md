@@ -28,3 +28,6 @@
 ## Service
 * @Injectable 데코레이터로 감싸져서 모듈에 제공되며, 이 서비스 인스턴스는 애플리케이션 전체에서 사용 가능
 * 서비스는 컨트롤러에서 데이터의 유효성 체크를 하거나 DB에 아이템을 생성하는 등의 작업을 하는 부분을 처리함
+#### 서비스 생성
+`nest g service 모듈명 --no-spec`
+<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/c18cb265-2d3f-452f-b247-08e3ecafd9a9" />
