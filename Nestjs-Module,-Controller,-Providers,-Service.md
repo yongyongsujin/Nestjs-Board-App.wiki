@@ -11,8 +11,7 @@
 ## Controller
 * 들어오는 요청을 처리하고 클라이언트에 응답을 반환
 * 컨트롤러는 @ Controller 데코레이터로 클래스를 데코레이션하여 정의함
-<img width="779" height="334" alt="image" src="https://github.com/user-attachments/assets/5e0e2e4b-f5b2-4241-a65b-da6257ca39dc" />
-
+<img width="285" height="77" alt="스크린샷 2025-12-15 오후 2 55 46" src="https://github.com/user-attachments/assets/a915e6ca-1486-4e8d-a2f1-efb292943bb5" />
 
 * 데코레이터를 인자를 Controller 에 의해서 처리되는 '경로'로 받음
 #### 컨트롤러 생성
