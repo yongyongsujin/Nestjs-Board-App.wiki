@@ -12,9 +12,18 @@
 * 들어오는 요청을 처리하고 클라이언트에 응답을 반환
 * 컨트롤러는 @ Controller 데코레이터로 클래스를 데코레이션하여 정의함
 <img width="285" height="77" alt="image" src="https://github.com/user-attachments/assets/c9483933-9d6b-41c1-ab31-d1c4f75c633c" />
-
 * 데코레이터를 인자를 Controller 에 의해서 처리되는 '경로'로 받음
 #### 컨트롤러 생성
 `nest g controller 모듈명 --no-spec`
 > cli 는 '모듈명' 폴더를 찾아 그 안에 컨트롤러 파일 생성 및 모듀 파일 내에 컨트롤러를 자동으로 넣어줌
 <img width="779" height="334" alt="image" src="https://github.com/user-attachments/assets/82809feb-b99a-4c0a-aeb9-87101b345e16" />
+
+
+## Providers
+* Nest 의 기본개념
+* 주요 특징 : 종속성을 주입할 수 있다는 것
+
+
+## Service
+* @Injectable 데코레이터로 감싸져서 모듈에 제공되며, 이 서비스 인스턴스는 애플리케이션 전체에서 사용 가능
+* 서비스는 컨트롤러에서 데이터의 유효성 체크를 하거나 DB에 아이템을 생성하는 등의 작업을 하는 부분을 처리함
