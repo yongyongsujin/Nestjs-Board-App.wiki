@@ -20,7 +20,7 @@
 <img width="738" height="288" alt="image" src="https://github.com/user-attachments/assets/6bad729c-cc42-4e03-8130-4b32f03e2827" /> 
 
 ### TypeORM 애플리케이션 이용하기
-@nestjs/typeorm
+`npm install pg typeorm @nestjs/typeorm --save`
 
 
 
