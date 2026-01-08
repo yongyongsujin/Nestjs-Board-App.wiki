@@ -21,5 +21,9 @@
 
 ### TypeORM 애플리케이션 이용하기
 `npm install pg typeorm @nestjs/typeorm --save`
+
 <img width="526" height="280" alt="image" src="https://github.com/user-attachments/assets/38722cad-f5e6-43ba-996e-3e5c45601d2f" />
+
+## 게시물을 위한 엔티티(Entity) 생성하기
+
 
