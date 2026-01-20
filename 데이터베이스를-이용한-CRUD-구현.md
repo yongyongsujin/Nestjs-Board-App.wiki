@@ -32,6 +32,12 @@
 - remove : 무조건 존재하는 아이템을 지워줌. 존재하지 않는 대상으로 시도 시 404 error 발생.<br>
 - delete : 아이템의 존재여부 확인 후, 존재 시에만 아이템을 지워줌. 때문에 DB에 2번 접근해야하는 remove 가 아닌 delete 사용 권장.
 
+1. 서비스 
+<img width="853" height="265" alt="image" src="https://github.com/user-attachments/assets/a8c4e95d-6311-4a84-bcb5-71a52e6a9b3a" />
+
+2. 컨트롤러
+<img width="601" height="208" alt="image" src="https://github.com/user-attachments/assets/67876634-b7fe-4f31-9985-4d591e64b476" />
+
 
 
 
