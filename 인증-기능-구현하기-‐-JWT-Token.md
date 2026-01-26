@@ -9,8 +9,5 @@
 - Header : 토큰에 대한 메타 데이터 포함함 (타입, 해싱 알고리즘, SHA256, RSA 등...)<br>
 - Payload : 유저정보, 만료정보, 주제 등...<br>
 - Verify Signature : 토큰이 보낸 사람에 의해 서명되었으며, 어떤 식으로든 변경되지 않았는지 확인하는데 사용되는 서명.<br>
-This is <span style="color: red;">red text</span> and <span style="color: blue;">blue text</span>.
-
-<span style="background-color: lightgrey;">This text has a background color</span>.
 
 
