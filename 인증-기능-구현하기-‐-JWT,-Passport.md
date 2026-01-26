@@ -44,3 +44,11 @@
 
 
 # Passport
+- 토큰을 갖고 요청 보낼 때, 서버에서 그 토큰이 유효한 것인지 체크한 후 <br>
+-> 유효하다면 payload  안에 들어있는 username 을 이용해 DB 에 있는 유저인지 체크 <br>
+-> 있는 유저라면 DB 에서 가져오고, 없는 유저라면 Error 반환. <br>
+<img width="589" height="222" alt="image" src="https://github.com/user-attachments/assets/b249a04c-797e-4ff2-88dc-a0d12b2fa63c" />
+
+1. passport-jwt 모듈 설치
+`npm install @types/passport-jwt --save`
+2. nestjs_board_app/src/auth/jwt.strategy.ts 생성
