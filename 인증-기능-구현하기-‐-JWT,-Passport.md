@@ -47,8 +47,43 @@
 - 토큰을 갖고 요청 보낼 때, 서버에서 그 토큰이 유효한 것인지 체크한 후 <br>
 -> 유효하다면 payload  안에 들어있는 username 을 이용해 DB 에 있는 유저인지 체크 <br>
 -> 있는 유저라면 DB 에서 가져오고, 없는 유저라면 Error 반환. <br>
-<img width="589" height="222" alt="image" src="https://github.com/user-attachments/assets/b249a04c-797e-4ff2-88dc-a0d12b2fa63c" />
+   <img width="589" height="222" alt="image" src="https://github.com/user-attachments/assets/b249a04c-797e-4ff2-88dc-a0d12b2fa63c" />
 
-1. passport-jwt 모듈 설치
-`npm install @types/passport-jwt --save`
-2. nestjs_board_app/src/auth/jwt.strategy.ts 생성
+1. passport-jwt 모듈 설치 <br>
+`npm install @types/passport-jwt --save` <br>
+2. JwtStrategy 클래스 생성  <br>
+`nestjs_board_app/src/auth/jwt.strategy.ts` <br>
+   <img width="767" height="666" alt="image" src="https://github.com/user-attachments/assets/de2ffb2d-2625-410e-be97-308741ac14fd" />
+
+3. JwtStrategy 클래스를 사용하기 위해 auth 모듈에서 exports 필요 <br>
+`nestjs_board_app/src/auth/auth.module.ts` <br>
+   <img width="523" height="403" alt="image" src="https://github.com/user-attachments/assets/efefa4d0-ce84-4a7f-be27-4d5364ed80db" />
+
+4. 인증 미들웨어 Guards 를 활용하여 user 정보를 request 에 넣어주기 <br>
+<img width="425" height="95" alt="image" src="https://github.com/user-attachments/assets/b3bcc628-b112-4ee6-a8ab-3cf17a16a72d" />
+
+- Guards : 지정된 경로로 통과할 수 있는 사람과 허용되지 않는 사람을 서버에 알려줌. <br>
+   <img width="879" height="835" alt="image" src="https://github.com/user-attachments/assets/7e2ebe6b-31cb-4106-8d2c-ee884c5be221" />
+
+### 커스텀 데코레이터 를 활용해 req.user 가 아닌 바로 user 라는 파라미터로 가져오기. <br>
+   <img width="666" height="170" alt="image" src="https://github.com/user-attachments/assets/0ac37116-1604-436c-8380-156d81da8928" />
+   <img width="868" height="426" alt="image" src="https://github.com/user-attachments/assets/c4963866-a33a-4fdc-acfc-d75a02376f24" />
+   <img width="798" height="134" alt="image" src="https://github.com/user-attachments/assets/feddb003-cd5b-45c3-9419-cae2662c7e0a" />
+
+### 인증된 유저만 게시물 보고 쓸 수 있게 해주기
+`@UseGuards(AuthGuard()) 활용` <br>
+1. board 모듈에 AuthModule 추가 <br>
+   <img width="755" height="351" alt="image" src="https://github.com/user-attachments/assets/892710d3-34ca-4c01-bdc6-3fd30f90c4bc" />
+
+2. board 컨트롤러에 @UseGuards(AuthGuard()) 추가 <br>
+   <img width="642" height="176" alt="image" src="https://github.com/user-attachments/assets/3cd4d8be-5cbd-4efd-a489-31fd88d4fbc1" />
+
+> 토큰 값 x -> 권한 없음 오류 발생 <br>
+>  <img width="1076" height="419" alt="image" src="https://github.com/user-attachments/assets/244bc8c7-54f4-4869-b6a1-ce120467c17d" />
+
+> 토큰 값 ㅇ -> 권한 있으므로 결과 출력 <br>
+>  <img width="1076" height="593" alt="image" src="https://github.com/user-attachments/assets/653beb3b-81f8-4137-940b-7486134f81be" />
+
+
+
+   
